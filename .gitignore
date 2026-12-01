@@ -1,0 +1,7 @@
+# baze se ne smiju dijeliti (licenca): svatko ih preuzima sam, vidi README.md
+data/
+# virtualno okruzenje i privremene datoteke
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
