@@ -1,0 +1,980 @@
+{
+ "svc2004": {
+  "per_run": [
+   {
+    "threshold": 1.3135985571946878,
+    "FRR": 0.325,
+    "FAR_skilled": 0.0875,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.17812500000000003,
+    "EER_random": 0.04062499999999999,
+    "AUC_skilled": 0.88671875,
+    "AUC_random": 0.9923437500000001,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5368109068744207,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.2375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.19999999999999998,
+    "EER_random": 0.012499999999999978,
+    "AUC_skilled": 0.89,
+    "AUC_random": 0.999609375,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5357536967854646,
+    "FRR": 0.1875,
+    "FAR_skilled": 0.38125,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.24062500000000003,
+    "EER_random": 0.07499999999999998,
+    "AUC_skilled": 0.8041406249999999,
+    "AUC_random": 0.986953125,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.3931616483450027,
+    "FRR": 0.25,
+    "FAR_skilled": 0.09375,
+    "FAR_random": 0.01875,
+    "EER_skilled": 0.19999999999999998,
+    "EER_random": 0.11250000000000002,
+    "AUC_skilled": 0.8985937500000001,
+    "AUC_random": 0.965859375,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.4352053127626645,
+    "FRR": 0.2625,
+    "FAR_skilled": 0.08125,
+    "FAR_random": 0.00625,
+    "EER_skilled": 0.13749999999999998,
+    "EER_random": 0.08750000000000001,
+    "AUC_skilled": 0.9348437500000001,
+    "AUC_random": 0.986484375,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4904498957072008,
+    "FRR": 0.1875,
+    "FAR_skilled": 0.16875,
+    "FAR_random": 0.125,
+    "EER_skilled": 0.17500000000000002,
+    "EER_random": 0.15000000000000002,
+    "AUC_skilled": 0.914765625,
+    "AUC_random": 0.9475,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.5594825157216068,
+    "FRR": 0.1375,
+    "FAR_skilled": 0.53125,
+    "FAR_random": 0.00625,
+    "EER_skilled": 0.271875,
+    "EER_random": 0.05312500000000002,
+    "AUC_skilled": 0.7989843749999999,
+    "AUC_random": 0.991171875,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.3731975172802464,
+    "FRR": 0.2625,
+    "FAR_skilled": 0.3,
+    "FAR_random": 0.00625,
+    "EER_skilled": 0.275,
+    "EER_random": 0.09999999999999999,
+    "AUC_skilled": 0.7867968750000001,
+    "AUC_random": 0.973671875,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.490107591687489,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.4875,
+    "FAR_random": 0.0375,
+    "EER_skilled": 0.32187499999999997,
+    "EER_random": 0.09999999999999999,
+    "AUC_skilled": 0.76875,
+    "AUC_random": 0.972421875,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.59535167325594,
+    "FRR": 0.2375,
+    "FAR_skilled": 0.45,
+    "FAR_random": 0.09375,
+    "EER_skilled": 0.30000000000000004,
+    "EER_random": 0.17187500000000003,
+    "AUC_skilled": 0.7644531249999998,
+    "AUC_random": 0.931796875,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.4582379504811824,
+    "FRR": 0.35,
+    "FAR_skilled": 0.2625,
+    "FAR_random": 0.04375,
+    "EER_skilled": 0.3375,
+    "EER_random": 0.21250000000000002,
+    "AUC_skilled": 0.759765625,
+    "AUC_random": 0.908046875,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4496141271898466,
+    "FRR": 0.3875,
+    "FAR_skilled": 0.24375,
+    "FAR_random": 0.01875,
+    "EER_skilled": 0.30000000000000004,
+    "EER_random": 0.13749999999999998,
+    "AUC_skilled": 0.7876562500000001,
+    "AUC_random": 0.944453125,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.5732848712450558,
+    "FRR": 0.05,
+    "FAR_skilled": 0.375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.17500000000000002,
+    "EER_random": 0.012499999999999978,
+    "AUC_skilled": 0.89703125,
+    "AUC_random": 0.9942968750000001,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5374009927939465,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.39375,
+    "FAR_random": 0.075,
+    "EER_skilled": 0.26249999999999996,
+    "EER_random": 0.09999999999999999,
+    "AUC_skilled": 0.81453125,
+    "AUC_random": 0.96609375,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.3447389777194416,
+    "FRR": 0.2625,
+    "FAR_skilled": 0.3,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.2875,
+    "EER_random": 0.0,
+    "AUC_skilled": 0.8157812500000001,
+    "AUC_random": 1.0,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4812957383751393,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.21875,
+    "FAR_random": 0.0375,
+    "EER_skilled": 0.1875,
+    "EER_random": 0.11250000000000002,
+    "AUC_skilled": 0.8675,
+    "AUC_random": 0.956015625,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5022322262851395,
+    "FRR": 0.1,
+    "FAR_skilled": 0.26875,
+    "FAR_random": 0.13125,
+    "EER_skilled": 0.19999999999999998,
+    "EER_random": 0.11562500000000002,
+    "AUC_skilled": 0.896953125,
+    "AUC_random": 0.9478906250000001,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4371833973957828,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.35625,
+    "FAR_random": 0.0625,
+    "EER_skilled": 0.25,
+    "EER_random": 0.13749999999999998,
+    "AUC_skilled": 0.8241406250000001,
+    "AUC_random": 0.961640625,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.5351417929326654,
+    "FRR": 0.1625,
+    "FAR_skilled": 0.3,
+    "FAR_random": 0.06875,
+    "EER_skilled": 0.1875,
+    "EER_random": 0.09687499999999999,
+    "AUC_skilled": 0.88140625,
+    "AUC_random": 0.9762500000000001,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.4804379075715126,
+    "FRR": 0.2,
+    "FAR_skilled": 0.28125,
+    "FAR_random": 0.025,
+    "EER_skilled": 0.22499999999999998,
+    "EER_random": 0.0625,
+    "AUC_skilled": 0.8671875,
+    "AUC_random": 0.98484375,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5225564093100008,
+    "FRR": 0.3125,
+    "FAR_skilled": 0.2,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.25,
+    "EER_random": 0.050000000000000024,
+    "AUC_skilled": 0.836171875,
+    "AUC_random": 0.9860156250000001,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.5679038669433563,
+    "FRR": 0.175,
+    "FAR_skilled": 0.28125,
+    "FAR_random": 0.08125,
+    "EER_skilled": 0.22499999999999998,
+    "EER_random": 0.13749999999999998,
+    "AUC_skilled": 0.8761718749999999,
+    "AUC_random": 0.941875,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.4776873149852994,
+    "FRR": 0.2125,
+    "FAR_skilled": 0.25625,
+    "FAR_random": 0.08125,
+    "EER_skilled": 0.23750000000000002,
+    "EER_random": 0.13749999999999998,
+    "AUC_skilled": 0.86078125,
+    "AUC_random": 0.9305468749999999,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5189641216380254,
+    "FRR": 0.225,
+    "FAR_skilled": 0.18125,
+    "FAR_random": 0.01875,
+    "EER_skilled": 0.21250000000000002,
+    "EER_random": 0.09999999999999999,
+    "AUC_skilled": 0.87546875,
+    "AUC_random": 0.9709375,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.6095019684744039,
+    "FRR": 0.275,
+    "FAR_skilled": 0.28125,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.275,
+    "EER_random": 0.025000000000000012,
+    "AUC_skilled": 0.8253125,
+    "AUC_random": 0.99859375,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5121842118427817,
+    "FRR": 0.2375,
+    "FAR_skilled": 0.3375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.284375,
+    "EER_random": 0.03749999999999999,
+    "AUC_skilled": 0.806875,
+    "AUC_random": 0.993203125,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5217380516048589,
+    "FRR": 0.2875,
+    "FAR_skilled": 0.4375,
+    "FAR_random": 0.01875,
+    "EER_skilled": 0.35,
+    "EER_random": 0.08750000000000001,
+    "AUC_skilled": 0.713125,
+    "AUC_random": 0.9696875,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.3624660340215058,
+    "FRR": 0.3875,
+    "FAR_skilled": 0.2125,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.26249999999999996,
+    "EER_random": 0.11250000000000002,
+    "AUC_skilled": 0.84046875,
+    "AUC_random": 0.9706250000000001,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5843780150026634,
+    "FRR": 0.125,
+    "FAR_skilled": 0.4625,
+    "FAR_random": 0.1375,
+    "EER_skilled": 0.275,
+    "EER_random": 0.13749999999999998,
+    "AUC_skilled": 0.83375,
+    "AUC_random": 0.957734375,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.596698142314539,
+    "FRR": 0.3375,
+    "FAR_skilled": 0.25,
+    "FAR_random": 0.075,
+    "EER_skilled": 0.2875,
+    "EER_random": 0.21250000000000002,
+    "AUC_skilled": 0.800859375,
+    "AUC_random": 0.910625,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   }
+  ],
+  "summary": {
+   "bez_krivotvorina": {
+    "threshold": {
+     "mean": 1.496395731269239,
+     "std": 0.08266901421020188
+    },
+    "FRR": {
+     "mean": 0.2125,
+     "std": 0.07331439149307589
+    },
+    "FAR_skilled": {
+     "mean": 0.32875000000000004,
+     "std": 0.10872844613991318
+    },
+    "FAR_random": {
+     "mean": 0.01583333333333333,
+     "std": 0.024565671621639456
+    },
+    "EER_skilled": {
+     "mean": 0.25229166666666664,
+     "std": 0.04998003073450657
+    },
+    "EER_random": {
+     "mean": 0.056875,
+     "std": 0.03402664397204049
+    },
+    "AUC_skilled": {
+     "mean": 0.8261875,
+     "std": 0.04970747109129236
+    },
+    "AUC_random": {
+     "mean": 0.9856770833333334,
+     "std": 0.011021133620672708
+    }
+   },
+   "s_krivotvorinama": {
+    "threshold": {
+     "mean": 1.490055297646886,
+     "std": 0.06964205532921142
+    },
+    "FRR": {
+     "mean": 0.2375,
+     "std": 0.08885850175044216
+    },
+    "FAR_skilled": {
+     "mean": 0.2525,
+     "std": 0.10472682719023495
+    },
+    "FAR_random": {
+     "mean": 0.062083333333333345,
+     "std": 0.04463198280256983
+    },
+    "EER_skilled": {
+     "mean": 0.23916666666666664,
+     "std": 0.05320296566504123
+    },
+    "EER_random": {
+     "mean": 0.13833333333333334,
+     "std": 0.03543749387615076
+    },
+    "AUC_skilled": {
+     "mean": 0.849078125,
+     "std": 0.051953843196790264
+    },
+    "AUC_random": {
+     "mean": 0.9488020833333332,
+     "std": 0.021266722637808405
+    }
+   }
+  },
+  "steps": 1500,
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "mobisig": {
+  "per_run": [
+   {
+    "threshold": 1.3999967655168153,
+    "FRR": 0.3156862745098039,
+    "FAR_skilled": 0.1588235294117647,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.221078431372549,
+    "EER_random": 0.0269607843137255,
+    "AUC_skilled": 0.8575951557093426,
+    "AUC_random": 0.9954267589388696,
+    "EER_skilled_forgers_outside_train": 0.2333333333333333,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.3941831506035427,
+    "FRR": 0.28823529411764703,
+    "FAR_skilled": 0.2235294117647059,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.24362745098039218,
+    "EER_random": 0.023529411764705896,
+    "AUC_skilled": 0.8283679354094579,
+    "AUC_random": 0.9979700115340253,
+    "EER_skilled_forgers_outside_train": 0.35816993464052294,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.403650508048534,
+    "FRR": 0.23529411764705882,
+    "FAR_skilled": 0.18235294117647058,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.21764705882352942,
+    "EER_random": 0.020098039215686293,
+    "AUC_skilled": 0.871078431372549,
+    "AUC_random": 0.9985467128027682,
+    "EER_skilled_forgers_outside_train": 0.2542483660130719,
+    "fold": 0,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4195221777501421,
+    "FRR": 0.24901960784313726,
+    "FAR_skilled": 0.09705882352941177,
+    "FAR_random": 0.03823529411764706,
+    "EER_skilled": 0.17303921568627453,
+    "EER_random": 0.09411764705882353,
+    "AUC_skilled": 0.9068973471741637,
+    "AUC_random": 0.9689561707035755,
+    "EER_skilled_forgers_outside_train": 0.19999999999999998,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.4090983543179856,
+    "FRR": 0.3137254901960784,
+    "FAR_skilled": 0.17058823529411765,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.24460784313725492,
+    "EER_random": 0.06813725490196076,
+    "AUC_skilled": 0.8425720876585928,
+    "AUC_random": 0.9833448673587082,
+    "EER_skilled_forgers_outside_train": 0.2218954248366013,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5253214975739897,
+    "FRR": 0.12352941176470589,
+    "FAR_skilled": 0.29705882352941176,
+    "FAR_random": 0.041176470588235294,
+    "EER_skilled": 0.21421568627450982,
+    "EER_random": 0.078921568627451,
+    "AUC_skilled": 0.8775144175317185,
+    "AUC_random": 0.9805017301038061,
+    "EER_skilled_forgers_outside_train": 0.22091503267973855,
+    "fold": 0,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.3584831589926367,
+    "FRR": 0.3509803921568627,
+    "FAR_skilled": 0.20588235294117646,
+    "FAR_random": 0.0058823529411764705,
+    "EER_skilled": 0.26813725490196083,
+    "EER_random": 0.07990196078431375,
+    "AUC_skilled": 0.8094636678200692,
+    "AUC_random": 0.9764705882352942,
+    "EER_skilled_forgers_outside_train": 0.29603921568627445,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.329868668259196,
+    "FRR": 0.403921568627451,
+    "FAR_skilled": 0.17352941176470588,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.25049019607843137,
+    "EER_random": 0.05539215686274511,
+    "AUC_skilled": 0.814244521337947,
+    "AUC_random": 0.9887831603229527,
+    "EER_skilled_forgers_outside_train": 0.3287058823529412,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4238854249889208,
+    "FRR": 0.30392156862745096,
+    "FAR_skilled": 0.24705882352941178,
+    "FAR_random": 0.0029411764705882353,
+    "EER_skilled": 0.27303921568627454,
+    "EER_random": 0.04460784313725488,
+    "AUC_skilled": 0.813477508650519,
+    "AUC_random": 0.9888696655132642,
+    "EER_skilled_forgers_outside_train": 0.31980392156862747,
+    "fold": 1,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4170914154668413,
+    "FRR": 0.4019607843137255,
+    "FAR_skilled": 0.1676470588235294,
+    "FAR_random": 0.011764705882352941,
+    "EER_skilled": 0.2823529411764706,
+    "EER_random": 0.1823529411764706,
+    "AUC_skilled": 0.7959054209919262,
+    "AUC_random": 0.8982641291810842,
+    "EER_skilled_forgers_outside_train": 0.305921568627451,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.456648625054384,
+    "FRR": 0.3941176470588235,
+    "FAR_skilled": 0.20588235294117646,
+    "FAR_random": 0.03823529411764706,
+    "EER_skilled": 0.3058823529411765,
+    "EER_random": 0.178921568627451,
+    "AUC_skilled": 0.7583044982698961,
+    "AUC_random": 0.9056286043829297,
+    "EER_skilled_forgers_outside_train": 0.3356470588235294,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4052081588818954,
+    "FRR": 0.3764705882352941,
+    "FAR_skilled": 0.19705882352941176,
+    "FAR_random": 0.014705882352941176,
+    "EER_skilled": 0.2671568627450981,
+    "EER_random": 0.1622549019607843,
+    "AUC_skilled": 0.7987081891580161,
+    "AUC_random": 0.918073817762399,
+    "EER_skilled_forgers_outside_train": 0.31286274509803924,
+    "fold": 1,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4685197464870825,
+    "FRR": 0.1843137254901961,
+    "FAR_skilled": 0.40294117647058825,
+    "FAR_random": 0.026470588235294117,
+    "EER_skilled": 0.2941176470588235,
+    "EER_random": 0.0730392156862745,
+    "AUC_skilled": 0.797006920415225,
+    "AUC_random": 0.9722202998846596,
+    "EER_skilled_forgers_outside_train": 0.3391275611368143,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.5197796596298438,
+    "FRR": 0.13529411764705881,
+    "FAR_skilled": 0.4588235294117647,
+    "FAR_random": 0.04411764705882353,
+    "EER_skilled": 0.2857843137254902,
+    "EER_random": 0.08578431372549021,
+    "AUC_skilled": 0.8015397923875432,
+    "AUC_random": 0.9680680507497116,
+    "EER_skilled_forgers_outside_train": 0.3371667768230888,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4496830070744722,
+    "FRR": 0.24705882352941178,
+    "FAR_skilled": 0.4,
+    "FAR_random": 0.023529411764705882,
+    "EER_skilled": 0.3058823529411765,
+    "EER_random": 0.09999999999999999,
+    "AUC_skilled": 0.7643771626297577,
+    "AUC_random": 0.961885813148789,
+    "EER_skilled_forgers_outside_train": 0.3391275611368143,
+    "fold": 2,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.478554001364764,
+    "FRR": 0.12352941176470589,
+    "FAR_skilled": 0.38529411764705884,
+    "FAR_random": 0.19117647058823528,
+    "EER_skilled": 0.2671568627450981,
+    "EER_random": 0.1622549019607843,
+    "AUC_skilled": 0.8282410611303346,
+    "AUC_random": 0.9221395617070358,
+    "EER_skilled_forgers_outside_train": 0.3122053315708306,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.6425549747066848,
+    "FRR": 0.11372549019607843,
+    "FAR_skilled": 0.47941176470588237,
+    "FAR_random": 0.24411764705882352,
+    "EER_skilled": 0.27990196078431373,
+    "EER_random": 0.17058823529411762,
+    "AUC_skilled": 0.8227739331026529,
+    "AUC_random": 0.9247347174163784,
+    "EER_skilled_forgers_outside_train": 0.33520599250936334,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.561884493737973,
+    "FRR": 0.08431372549019608,
+    "FAR_skilled": 0.3941176470588235,
+    "FAR_random": 0.18235294117647058,
+    "EER_skilled": 0.21519607843137256,
+    "EER_random": 0.12107843137254903,
+    "AUC_skilled": 0.8464186851211072,
+    "AUC_random": 0.9352422145328719,
+    "EER_skilled_forgers_outside_train": 0.16858338841154435,
+    "fold": 2,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4312737114712526,
+    "FRR": 0.2875,
+    "FAR_skilled": 0.196875,
+    "FAR_random": 0.003125,
+    "EER_skilled": 0.24739583333333334,
+    "EER_random": 0.043749999999999976,
+    "AUC_skilled": 0.84255859375,
+    "AUC_random": 0.9931966145833333,
+    "EER_skilled_forgers_outside_train": 0.25317028985507245,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.2783608634629031,
+    "FRR": 0.41041666666666665,
+    "FAR_skilled": 0.146875,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.28125,
+    "EER_random": 0.05885416666666667,
+    "AUC_skilled": 0.8159895833333335,
+    "AUC_random": 0.9888671875,
+    "EER_skilled_forgers_outside_train": 0.31277173913043477,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.2889025131925156,
+    "FRR": 0.275,
+    "FAR_skilled": 0.178125,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.21250000000000002,
+    "EER_random": 0.043749999999999976,
+    "AUC_skilled": 0.8725976562500001,
+    "AUC_random": 0.9943033854166667,
+    "EER_skilled_forgers_outside_train": 0.26064311594202894,
+    "fold": 3,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4341009271061642,
+    "FRR": 0.21666666666666667,
+    "FAR_skilled": 0.178125,
+    "FAR_random": 0.028125,
+    "EER_skilled": 0.19999999999999998,
+    "EER_random": 0.10989583333333336,
+    "AUC_skilled": 0.8861979166666667,
+    "AUC_random": 0.9572330729166666,
+    "EER_skilled_forgers_outside_train": 0.20851449275362322,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.3733625334365263,
+    "FRR": 0.26458333333333334,
+    "FAR_skilled": 0.140625,
+    "FAR_random": 0.01875,
+    "EER_skilled": 0.19999999999999998,
+    "EER_random": 0.09010416666666668,
+    "AUC_skilled": 0.8857031249999999,
+    "AUC_random": 0.9719270833333333,
+    "EER_skilled_forgers_outside_train": 0.19044384057971014,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.4276509993414577,
+    "FRR": 0.24791666666666667,
+    "FAR_skilled": 0.16875,
+    "FAR_random": 0.0125,
+    "EER_skilled": 0.19374999999999998,
+    "EER_random": 0.08385416666666669,
+    "AUC_skilled": 0.8664192708333334,
+    "AUC_random": 0.9665625,
+    "EER_skilled_forgers_outside_train": 0.20208333333333336,
+    "fold": 3,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   },
+   {
+    "threshold": 1.458031809735323,
+    "FRR": 0.12083333333333333,
+    "FAR_skilled": 0.34375,
+    "FAR_random": 0.053125,
+    "EER_skilled": 0.21614583333333334,
+    "EER_random": 0.06614583333333332,
+    "AUC_skilled": 0.8727734375,
+    "AUC_random": 0.9859765625000001,
+    "EER_skilled_forgers_outside_train": 0.258125,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 0
+   },
+   {
+    "threshold": 1.3356866227942907,
+    "FRR": 0.26875,
+    "FAR_skilled": 0.178125,
+    "FAR_random": 0.00625,
+    "EER_skilled": 0.21614583333333334,
+    "EER_random": 0.0625,
+    "AUC_skilled": 0.8624088541666668,
+    "AUC_random": 0.9843815104166667,
+    "EER_skilled_forgers_outside_train": 0.2295833333333333,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 1
+   },
+   {
+    "threshold": 1.38629560073926,
+    "FRR": 0.2875,
+    "FAR_skilled": 0.2125,
+    "FAR_random": 0.003125,
+    "EER_skilled": 0.25,
+    "EER_random": 0.05625000000000001,
+    "AUC_skilled": 0.8531901041666667,
+    "AUC_random": 0.9910026041666666,
+    "EER_skilled_forgers_outside_train": 0.2602083333333333,
+    "fold": 4,
+    "variant": "bez_krivotvorina",
+    "seed": 2
+   },
+   {
+    "threshold": 1.4270534896212321,
+    "FRR": 0.19375,
+    "FAR_skilled": 0.303125,
+    "FAR_random": 0.084375,
+    "EER_skilled": 0.22760416666666666,
+    "EER_random": 0.11250000000000002,
+    "AUC_skilled": 0.8562109375,
+    "AUC_random": 0.95177734375,
+    "EER_skilled_forgers_outside_train": 0.23979166666666668,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 0
+   },
+   {
+    "threshold": 1.478916978478764,
+    "FRR": 0.08333333333333333,
+    "FAR_skilled": 0.340625,
+    "FAR_random": 0.11875,
+    "EER_skilled": 0.17239583333333336,
+    "EER_random": 0.10364583333333331,
+    "AUC_skilled": 0.8825000000000001,
+    "AUC_random": 0.9484700520833335,
+    "EER_skilled_forgers_outside_train": 0.25,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 1
+   },
+   {
+    "threshold": 1.5484126262124684,
+    "FRR": 0.11666666666666667,
+    "FAR_skilled": 0.346875,
+    "FAR_random": 0.1375,
+    "EER_skilled": 0.24010416666666667,
+    "EER_random": 0.13124999999999998,
+    "AUC_skilled": 0.8530403645833333,
+    "AUC_random": 0.9471679687500001,
+    "EER_skilled_forgers_outside_train": 0.31833333333333336,
+    "fold": 4,
+    "variant": "s_krivotvorinama",
+    "seed": 2
+   }
+  ],
+  "summary": {
+   "bez_krivotvorina": {
+    "threshold": {
+     "mean": 1.3951067473997727,
+     "std": 0.06543168462258131
+    },
+    "FRR": {
+     "mean": 0.274313725490196,
+     "std": 0.08066776594632288
+    },
+    "FAR_skilled": {
+     "mean": 0.24727941176470586,
+     "std": 0.09823928421801444
+    },
+    "FAR_random": {
+     "mean": 0.011237745098039214,
+     "std": 0.01679384865231043
+    },
+    "EER_skilled": {
+     "mean": 0.2522160947712419,
+     "std": 0.030267302036580377
+    },
+    "EER_random": {
+     "mean": 0.056037581699346396,
+     "std": 0.02229343865760652
+    },
+    "AUC_skilled": {
+     "mean": 0.8317779549932719,
+     "std": 0.031768203467720545
+    },
+    "AUC_random": {
+     "mean": 0.9857312617142444,
+     "std": 0.010785192306968264
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.2920149576190461,
+     "std": 0.042301063115547634
+    }
+   },
+   "s_krivotvorinama": {
+    "threshold": {
+     "mean": 1.4670254168700851,
+     "std": 0.07077895825831085
+    },
+    "FRR": {
+     "mean": 0.22022058823529417,
+     "std": 0.1091410496135724
+    },
+    "FAR_skilled": {
+     "mean": 0.2581495098039216,
+     "std": 0.10902636739121604
+    },
+    "FAR_random": {
+     "mean": 0.07745098039215685,
+     "std": 0.07563706230199259
+    },
+    "EER_skilled": {
+     "mean": 0.2322242647058824,
+     "std": 0.040118640411348466
+    },
+    "EER_random": {
+     "mean": 0.12332516339869283,
+     "std": 0.03752759119069106
+    },
+    "AUC_skilled": {
+     "mean": 0.847160483648116,
+     "std": 0.03922577471108282
+    },
+    "AUC_random": {
+     "mean": 0.945334922265475,
+     "std": 0.026068002923989343
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.25482688061491765,
+     "std": 0.05674302308878644
+    }
+   }
+  },
+  "steps": 1500,
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ }
+}

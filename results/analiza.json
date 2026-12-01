@@ -1,0 +1,605 @@
+{
+ "summary": {
+  "svc2004": {
+   "dtw": {
+    "threshold": {
+     "mean": 1.3673578746388246,
+     "std": 0.06808284442420884
+    },
+    "FRR": {
+     "mean": 0.20750000000000002,
+     "std": 0.0989317946870469
+    },
+    "FAR_skilled": {
+     "mean": 0.12874999999999998,
+     "std": 0.06887488656977955
+    },
+    "FAR_random": {
+     "mean": 0.0,
+     "std": 0.0
+    },
+    "EER_skilled": {
+     "mean": 0.17750000000000002,
+     "std": 0.07474958193863028
+    },
+    "EER_random": {
+     "mean": 0.0125,
+     "std": 0.01936491673103709
+    },
+    "AUC_skilled": {
+     "mean": 0.905171875,
+     "std": 0.05519820465264248
+    },
+    "AUC_random": {
+     "mean": 0.9981874999999999,
+     "std": 0.0024503866085273263
+    },
+    "val_EER_skilled_best": {
+     "mean": 0.076,
+     "std": 0.007999999999999985
+    }
+   },
+   "fuzija": {
+    "threshold": {
+     "mean": -0.9540419915527143,
+     "std": 0.04539385244154427
+    },
+    "FRR": {
+     "mean": 0.20750000000000002,
+     "std": 0.08729738445871865
+    },
+    "FAR_skilled": {
+     "mean": 0.16625000000000004,
+     "std": 0.07964112212502616
+    },
+    "FAR_random": {
+     "mean": 0.0,
+     "std": 0.0
+    },
+    "EER_skilled": {
+     "mean": 0.178125,
+     "std": 0.06447908252552398
+    },
+    "EER_random": {
+     "mean": 0.029166666666666653,
+     "std": 0.04771697519984081
+    },
+    "AUC_skilled": {
+     "mean": 0.9036197916666666,
+     "std": 0.05708759108208679
+    },
+    "AUC_random": {
+     "mean": 0.9929062500000001,
+     "std": 0.015062429762975959
+    },
+    "weight_dtw": {
+     "mean": 0.6133333333333333,
+     "std": 0.18208667044996887
+    }
+   },
+   "siamese_bez_krivotvorina": {
+    "threshold": {
+     "mean": 1.496395731269239,
+     "std": 0.08266901421020188
+    },
+    "FRR": {
+     "mean": 0.2125,
+     "std": 0.07331439149307589
+    },
+    "FAR_skilled": {
+     "mean": 0.32875000000000004,
+     "std": 0.10872844613991318
+    },
+    "FAR_random": {
+     "mean": 0.01583333333333333,
+     "std": 0.024565671621639456
+    },
+    "EER_skilled": {
+     "mean": 0.25229166666666664,
+     "std": 0.04998003073450657
+    },
+    "EER_random": {
+     "mean": 0.056875,
+     "std": 0.03402664397204049
+    },
+    "AUC_skilled": {
+     "mean": 0.8261875,
+     "std": 0.04970747109129236
+    },
+    "AUC_random": {
+     "mean": 0.9856770833333334,
+     "std": 0.011021133620672708
+    }
+   },
+   "siamese_s_krivotvorinama": {
+    "threshold": {
+     "mean": 1.490055297646886,
+     "std": 0.06964205532921142
+    },
+    "FRR": {
+     "mean": 0.2375,
+     "std": 0.08885850175044216
+    },
+    "FAR_skilled": {
+     "mean": 0.2525,
+     "std": 0.10472682719023495
+    },
+    "FAR_random": {
+     "mean": 0.062083333333333345,
+     "std": 0.04463198280256983
+    },
+    "EER_skilled": {
+     "mean": 0.23916666666666664,
+     "std": 0.05320296566504123
+    },
+    "EER_random": {
+     "mean": 0.13833333333333334,
+     "std": 0.03543749387615076
+    },
+    "AUC_skilled": {
+     "mean": 0.849078125,
+     "std": 0.051953843196790264
+    },
+    "AUC_random": {
+     "mean": 0.9488020833333332,
+     "std": 0.021266722637808405
+    }
+   }
+  },
+  "mobisig": {
+   "dtw": {
+    "threshold": {
+     "mean": 1.3526289815127326,
+     "std": 0.02390122621445215
+    },
+    "FRR": {
+     "mean": 0.17198529411764704,
+     "std": 0.07507947858486473
+    },
+    "FAR_skilled": {
+     "mean": 0.13661764705882354,
+     "std": 0.09279832713953519
+    },
+    "FAR_random": {
+     "mean": 0.0,
+     "std": 0.0
+    },
+    "EER_skilled": {
+     "mean": 0.14017156862745098,
+     "std": 0.027875998972656895
+    },
+    "EER_random": {
+     "mean": 0.01938725490196077,
+     "std": 0.014906155179995146
+    },
+    "AUC_skilled": {
+     "mean": 0.9334600138768743,
+     "std": 0.023068396568784316
+    },
+    "AUC_random": {
+     "mean": 0.9974476688653404,
+     "std": 0.0034039712478892603
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.1689693334099639,
+     "std": 0.04211757978971391
+    },
+    "val_EER_skilled_best": {
+     "mean": 0.10316666666666667,
+     "std": 0.01675310916417208
+    }
+   },
+   "fuzija": {
+    "threshold": {
+     "mean": -0.551884866219082,
+     "std": 0.050499896690717964
+    },
+    "FRR": {
+     "mean": 0.19040849673202617,
+     "std": 0.09759557986066107
+    },
+    "FAR_skilled": {
+     "mean": 0.14371323529411761,
+     "std": 0.09146984939175785
+    },
+    "FAR_random": {
+     "mean": 0.00241421568627451,
+     "std": 0.005787713980655592
+    },
+    "EER_skilled": {
+     "mean": 0.15424019607843137,
+     "std": 0.037460375574219815
+    },
+    "EER_random": {
+     "mean": 0.03061274509803921,
+     "std": 0.018789140791505253
+    },
+    "AUC_skilled": {
+     "mean": 0.9236893112024221,
+     "std": 0.027467388124298265
+    },
+    "AUC_random": {
+     "mean": 0.9954048563052672,
+     "std": 0.004382076514854356
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.18246643765306153,
+     "std": 0.04548148244274989
+    },
+    "weight_dtw": {
+     "mean": 0.7666666666666667,
+     "std": 0.1885618083164127
+    }
+   },
+   "siamese_bez_krivotvorina": {
+    "threshold": {
+     "mean": 1.3951067473997727,
+     "std": 0.06543168462258131
+    },
+    "FRR": {
+     "mean": 0.274313725490196,
+     "std": 0.08066776594632288
+    },
+    "FAR_skilled": {
+     "mean": 0.24727941176470586,
+     "std": 0.09823928421801444
+    },
+    "FAR_random": {
+     "mean": 0.011237745098039214,
+     "std": 0.01679384865231043
+    },
+    "EER_skilled": {
+     "mean": 0.2522160947712419,
+     "std": 0.030267302036580377
+    },
+    "EER_random": {
+     "mean": 0.056037581699346396,
+     "std": 0.02229343865760652
+    },
+    "AUC_skilled": {
+     "mean": 0.8317779549932719,
+     "std": 0.031768203467720545
+    },
+    "AUC_random": {
+     "mean": 0.9857312617142444,
+     "std": 0.010785192306968264
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.2920149576190461,
+     "std": 0.042301063115547634
+    }
+   },
+   "siamese_s_krivotvorinama": {
+    "threshold": {
+     "mean": 1.4670254168700851,
+     "std": 0.07077895825831085
+    },
+    "FRR": {
+     "mean": 0.22022058823529417,
+     "std": 0.1091410496135724
+    },
+    "FAR_skilled": {
+     "mean": 0.2581495098039216,
+     "std": 0.10902636739121604
+    },
+    "FAR_random": {
+     "mean": 0.07745098039215685,
+     "std": 0.07563706230199259
+    },
+    "EER_skilled": {
+     "mean": 0.2322242647058824,
+     "std": 0.040118640411348466
+    },
+    "EER_random": {
+     "mean": 0.12332516339869283,
+     "std": 0.03752759119069106
+    },
+    "AUC_skilled": {
+     "mean": 0.847160483648116,
+     "std": 0.03922577471108282
+    },
+    "AUC_random": {
+     "mean": 0.945334922265475,
+     "std": 0.026068002923989343
+    },
+    "EER_skilled_forgers_outside_train": {
+     "mean": 0.25482688061491765,
+     "std": 0.05674302308878644
+    }
+   }
+  }
+ },
+ "det_figure": "C:\\Users\\lela1\\Documents\\krivotvorine-potpisa\\results\\figures\\det_krivulje.png",
+ "svc2004": {
+  "per_fold": [
+   {
+    "fold": 0,
+    "dtw": 0.0625,
+    "fuzija": 0.09583333333333333,
+    "w_dtw": [
+     0.8,
+     0.2,
+     0.5
+    ],
+    "siamese_bez_krivotvorina": 0.20625000000000004,
+    "siamese_s_krivotvorinama": 0.1708333333333333
+   },
+   {
+    "fold": 1,
+    "dtw": 0.275,
+    "fuzija": 0.2791666666666666,
+    "w_dtw": [
+     0.6,
+     0.3,
+     0.7
+    ],
+    "siamese_bez_krivotvorina": 0.2895833333333333,
+    "siamese_s_krivotvorinama": 0.31250000000000006
+   },
+   {
+    "fold": 2,
+    "dtw": 0.13749999999999998,
+    "fuzija": 0.15416666666666665,
+    "w_dtw": [
+     0.8,
+     0.4,
+     0.6
+    ],
+    "siamese_bez_krivotvorina": 0.24166666666666667,
+    "siamese_s_krivotvorinama": 0.2125
+   },
+   {
+    "fold": 3,
+    "dtw": 0.17500000000000002,
+    "fuzija": 0.16145833333333334,
+    "w_dtw": [
+     0.8,
+     0.8,
+     0.7
+    ],
+    "siamese_bez_krivotvorina": 0.22083333333333333,
+    "siamese_s_krivotvorinama": 0.225
+   },
+   {
+    "fold": 4,
+    "dtw": 0.23750000000000002,
+    "fuzija": 0.19999999999999998,
+    "w_dtw": [
+     0.6,
+     0.7,
+     0.7
+    ],
+    "siamese_bez_krivotvorina": 0.303125,
+    "siamese_s_krivotvorinama": 0.27499999999999997
+   }
+  ],
+  "per_user_dtw": {
+   "genuine": {
+    "users": 40,
+    "total_errors": 83,
+    "per_signature_n": 10,
+    "share_top20pct": 0.7228915662650602,
+    "top20pct_users": 8,
+    "users_without_errors": 18,
+    "worst": [
+     [
+      "svc08",
+      10
+     ],
+     [
+      "svc12",
+      10
+     ],
+     [
+      "svc15",
+      10
+     ],
+     [
+      "svc06",
+      8
+     ],
+     [
+      "svc16",
+      8
+     ]
+    ]
+   },
+   "skilled": {
+    "users": 40,
+    "total_errors": 103,
+    "per_signature_n": 20,
+    "share_top20pct": 0.7961165048543689,
+    "top20pct_users": 8,
+    "users_without_errors": 21,
+    "worst": [
+     [
+      "svc10",
+      18
+     ],
+     [
+      "svc32",
+      17
+     ],
+     [
+      "svc24",
+      11
+     ],
+     [
+      "svc13",
+      10
+     ],
+     [
+      "svc11",
+      7
+     ]
+    ]
+   }
+  },
+  "correlation": {
+   "siamese_bez_krivotvorina": {
+    "genuine": 0.407366171038569,
+    "skilled": 0.49556800870001366
+   },
+   "siamese_s_krivotvorinama": {
+    "genuine": 0.45689423058894113,
+    "skilled": 0.46848248981639046
+   }
+  },
+  "failure": {
+   "user": "svc32",
+   "forgery": "svc32_s05",
+   "forgery_score": 1.0932315486941786,
+   "genuine": "svc32_g20",
+   "genuine_score": 1.6262513453745076,
+   "threshold": 1.503510109829375,
+   "user_accepted_forgeries": 17,
+   "forger": null
+  }
+ },
+ "mobisig": {
+  "per_fold": [
+   {
+    "fold": 0,
+    "dtw": 0.15294117647058825,
+    "fuzija": 0.13725490196078435,
+    "w_dtw": [
+     1.0,
+     0.8,
+     0.7
+    ],
+    "siamese_bez_krivotvorina": 0.22745098039215686,
+    "siamese_s_krivotvorinama": 0.21062091503267977
+   },
+   {
+    "fold": 1,
+    "dtw": 0.10588235294117646,
+    "fuzija": 0.2133986928104575,
+    "w_dtw": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "siamese_bez_krivotvorina": 0.2638888888888889,
+    "siamese_s_krivotvorinama": 0.2851307189542484
+   },
+   {
+    "fold": 2,
+    "dtw": 0.1857843137254902,
+    "fuzija": 0.17679738562091504,
+    "w_dtw": [
+     1.0,
+     1.0,
+     0.7
+    ],
+    "siamese_bez_krivotvorina": 0.29526143790849674,
+    "siamese_s_krivotvorinama": 0.2540849673202615
+   },
+   {
+    "fold": 3,
+    "dtw": 0.11875000000000001,
+    "fuzija": 0.11996527777777781,
+    "w_dtw": [
+     0.7,
+     0.9,
+     0.8
+    ],
+    "siamese_bez_krivotvorina": 0.24704861111111112,
+    "siamese_s_krivotvorinama": 0.19791666666666666
+   },
+   {
+    "fold": 4,
+    "dtw": 0.13749999999999998,
+    "fuzija": 0.12378472222222221,
+    "w_dtw": [
+     0.7,
+     0.9,
+     0.9
+    ],
+    "siamese_bez_krivotvorina": 0.22743055555555558,
+    "siamese_s_krivotvorinama": 0.21336805555555557
+   }
+  ],
+  "per_user_dtw": {
+   "genuine": {
+    "users": 83,
+    "total_errors": 430,
+    "per_signature_n": 30,
+    "share_top20pct": 0.6674418604651163,
+    "top20pct_users": 17,
+    "users_without_errors": 29,
+    "worst": [
+     [
+      "mob04",
+      28
+     ],
+     [
+      "mob20",
+      23
+     ],
+     [
+      "mob78",
+      22
+     ],
+     [
+      "mob40",
+      21
+     ],
+     [
+      "mob35",
+      20
+     ]
+    ]
+   },
+   "skilled": {
+    "users": 83,
+    "total_errors": 227,
+    "per_signature_n": 20,
+    "share_top20pct": 0.7929515418502202,
+    "top20pct_users": 17,
+    "users_without_errors": 45,
+    "worst": [
+     [
+      "mob27",
+      17
+     ],
+     [
+      "mob53",
+      15
+     ],
+     [
+      "mob54",
+      15
+     ],
+     [
+      "mob31",
+      14
+     ],
+     [
+      "mob38",
+      14
+     ]
+    ]
+   }
+  },
+  "correlation": {
+   "siamese_bez_krivotvorina": {
+    "genuine": 0.5977867310268775,
+    "skilled": 0.629273714134935
+   },
+   "siamese_s_krivotvorinama": {
+    "genuine": 0.45138285189876787,
+    "skilled": 0.579832149453453
+   }
+  },
+  "failure": {
+   "user": "mob38",
+   "forgery": "mob38_s15",
+   "forgery_score": 0.9837561846089119,
+   "genuine": "mob38_g16",
+   "genuine_score": 1.5721514894048774,
+   "threshold": 1.3926187041207274,
+   "user_accepted_forgeries": 14,
+   "forger": "mob41"
+  }
+ }
+}

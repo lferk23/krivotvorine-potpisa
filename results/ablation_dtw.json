@@ -1,0 +1,218 @@
+[
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v",
+  "band": 0.1,
+  "EER_skilled": 0.20874999999999994,
+  "EER_skilled_std": 0.03195455757791053,
+  "EER_random": 0.0018749999999999954
+ },
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v",
+  "band": 0.2,
+  "EER_skilled": 0.209375,
+  "EER_skilled_std": 0.03388860427931491,
+  "EER_random": 0.0037499999999999908
+ },
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v+p",
+  "band": 0.1,
+  "EER_skilled": 0.216875,
+  "EER_skilled_std": 0.03789376597806031,
+  "EER_random": 0.03750000000000001
+ },
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v+p",
+  "band": 0.2,
+  "EER_skilled": 0.21437499999999998,
+  "EER_skilled_std": 0.038507304501873424,
+  "EER_random": 0.03500000000000001
+ },
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "sve",
+  "band": 0.1,
+  "EER_skilled": 0.224375,
+  "EER_skilled_std": 0.03874999999999999,
+  "EER_random": 0.03312499999999999
+ },
+ {
+  "db": "svc2004",
+  "normalization": "skup_za_ucenje",
+  "features": "sve",
+  "band": 0.2,
+  "EER_skilled": 0.22000000000000003,
+  "EER_skilled_std": 0.033459397035810426,
+  "EER_random": 0.03312499999999999
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "xy+v",
+  "band": 0.1,
+  "EER_skilled": 0.175,
+  "EER_skilled_std": 0.042573465914816,
+  "EER_random": 0.0024999999999999957
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "xy+v",
+  "band": 0.2,
+  "EER_skilled": 0.175,
+  "EER_skilled_std": 0.048733971724044804,
+  "EER_random": 0.0024999999999999957
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "xy+v+p",
+  "band": 0.1,
+  "EER_skilled": 0.14250000000000002,
+  "EER_skilled_std": 0.0422788363132194,
+  "EER_random": 0.0
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "xy+v+p",
+  "band": 0.2,
+  "EER_skilled": 0.14187500000000003,
+  "EER_skilled_std": 0.041486066938190236,
+  "EER_random": 0.0
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "sve",
+  "band": 0.1,
+  "EER_skilled": 0.149375,
+  "EER_skilled_std": 0.05674779731408085,
+  "EER_random": 0.0024999999999999957
+ },
+ {
+  "db": "svc2004",
+  "normalization": "po_potpisu",
+  "features": "sve",
+  "band": 0.2,
+  "EER_skilled": 0.15,
+  "EER_skilled_std": 0.0570087712549569,
+  "EER_random": 0.0024999999999999957
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v",
+  "band": 0.1,
+  "EER_skilled": 0.2126286764705882,
+  "EER_skilled_std": 0.05732237564315734,
+  "EER_random": 0.03482230392156862
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v",
+  "band": 0.2,
+  "EER_skilled": 0.20823529411764707,
+  "EER_skilled_std": 0.056188315878294,
+  "EER_random": 0.034166666666666665
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v+p",
+  "band": 0.1,
+  "EER_skilled": 0.24361519607843135,
+  "EER_skilled_std": 0.04928969938993942,
+  "EER_random": 0.09517769607843136
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "xy+v+p",
+  "band": 0.2,
+  "EER_skilled": 0.24109681372549022,
+  "EER_skilled_std": 0.046302060527192754,
+  "EER_random": 0.0935110294117647
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "sve",
+  "band": 0.1,
+  "EER_skilled": 0.24851102941176473,
+  "EER_skilled_std": 0.038629113054592226,
+  "EER_random": 0.10553921568627452
+ },
+ {
+  "db": "mobisig",
+  "normalization": "skup_za_ucenje",
+  "features": "sve",
+  "band": 0.2,
+  "EER_skilled": 0.24416666666666664,
+  "EER_skilled_std": 0.03673140648827224,
+  "EER_random": 0.10379901960784314
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "xy+v",
+  "band": 0.1,
+  "EER_skilled": 0.15964460784313728,
+  "EER_skilled_std": 0.03409060314478016,
+  "EER_random": 0.019650735294117642
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "xy+v",
+  "band": 0.2,
+  "EER_skilled": 0.15707107843137255,
+  "EER_skilled_std": 0.03516213813415118,
+  "EER_random": 0.01895220588235294
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "xy+v+p",
+  "band": 0.1,
+  "EER_skilled": 0.14477328431372552,
+  "EER_skilled_std": 0.020385685925369993,
+  "EER_random": 0.018419117647058825
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "xy+v+p",
+  "band": 0.2,
+  "EER_skilled": 0.14005514705882355,
+  "EER_skilled_std": 0.020494062018029682,
+  "EER_random": 0.015588235294117642
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "sve",
+  "band": 0.1,
+  "EER_skilled": 0.13664215686274508,
+  "EER_skilled_std": 0.027143321462902197,
+  "EER_random": 0.021053921568627447
+ },
+ {
+  "db": "mobisig",
+  "normalization": "po_potpisu",
+  "features": "sve",
+  "band": 0.2,
+  "EER_skilled": 0.13522671568627448,
+  "EER_skilled_std": 0.027288177621080923,
+  "EER_random": 0.018149509803921555
+ }
+]

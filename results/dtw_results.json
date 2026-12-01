@@ -1,0 +1,245 @@
+{
+ "svc2004": {
+  "per_fold": [
+   {
+    "threshold": 1.3351731082276626,
+    "FRR": 0.0875,
+    "FAR_skilled": 0.025,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.0625,
+    "EER_random": 0.0,
+    "AUC_skilled": 0.97140625,
+    "AUC_random": 1.0,
+    "fold": 0,
+    "normalization": "po_potpisu",
+    "band": 0.1,
+    "features": "sve",
+    "val_EER_skilled_best": 0.07999999999999999
+   },
+   {
+    "threshold": 1.503510109829375,
+    "FRR": 0.3625,
+    "FAR_skilled": 0.1375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.275,
+    "EER_random": 0.050000000000000024,
+    "AUC_skilled": 0.804375,
+    "AUC_random": 0.993828125,
+    "fold": 1,
+    "normalization": "skup_za_ucenje",
+    "band": 0.1,
+    "features": "xy+v+p",
+    "val_EER_skilled_best": 0.07999999999999999
+   },
+   {
+    "threshold": 1.3327020517123616,
+    "FRR": 0.1375,
+    "FAR_skilled": 0.2375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.13749999999999998,
+    "EER_random": 0.012499999999999978,
+    "AUC_skilled": 0.928203125,
+    "AUC_random": 0.9971093750000001,
+    "fold": 2,
+    "normalization": "po_potpisu",
+    "band": 0.2,
+    "features": "sve",
+    "val_EER_skilled_best": 0.07999999999999999
+   },
+   {
+    "threshold": 1.3327020517123616,
+    "FRR": 0.175,
+    "FAR_skilled": 0.14375,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.17500000000000002,
+    "EER_random": 0.0,
+    "AUC_skilled": 0.91765625,
+    "AUC_random": 1.0,
+    "fold": 3,
+    "normalization": "po_potpisu",
+    "band": 0.2,
+    "features": "sve",
+    "val_EER_skilled_best": 0.07999999999999999
+   },
+   {
+    "threshold": 1.3327020517123616,
+    "FRR": 0.275,
+    "FAR_skilled": 0.1,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.23750000000000002,
+    "EER_random": 0.0,
+    "AUC_skilled": 0.9042187500000001,
+    "AUC_random": 1.0,
+    "fold": 4,
+    "normalization": "po_potpisu",
+    "band": 0.2,
+    "features": "sve",
+    "val_EER_skilled_best": 0.060000000000000026
+   }
+  ],
+  "summary": {
+   "threshold": {
+    "mean": 1.3673578746388246,
+    "std": 0.06808284442420884
+   },
+   "FRR": {
+    "mean": 0.20750000000000002,
+    "std": 0.0989317946870469
+   },
+   "FAR_skilled": {
+    "mean": 0.12874999999999998,
+    "std": 0.06887488656977955
+   },
+   "FAR_random": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "EER_skilled": {
+    "mean": 0.17750000000000002,
+    "std": 0.07474958193863028
+   },
+   "EER_random": {
+    "mean": 0.0125,
+    "std": 0.01936491673103709
+   },
+   "AUC_skilled": {
+    "mean": 0.905171875,
+    "std": 0.05519820465264248
+   },
+   "AUC_random": {
+    "mean": 0.9981874999999999,
+    "std": 0.0024503866085273263
+   },
+   "val_EER_skilled_best": {
+    "mean": 0.076,
+    "std": 0.007999999999999985
+   }
+  }
+ },
+ "mobisig": {
+  "per_fold": [
+   {
+    "threshold": 1.3192893811280761,
+    "FRR": 0.30196078431372547,
+    "FAR_skilled": 0.07352941176470588,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.15294117647058825,
+    "EER_random": 0.01176470588235292,
+    "AUC_skilled": 0.9233506343713956,
+    "AUC_random": 0.9986562860438293,
+    "EER_skilled_forgers_outside_train": 0.19999999999999998,
+    "fold": 0,
+    "normalization": "po_potpisu",
+    "band": 0.2,
+    "features": "xy+v+p",
+    "val_EER_skilled_best": 0.09416666666666669
+   },
+   {
+    "threshold": 1.3420617603943457,
+    "FRR": 0.17254901960784313,
+    "FAR_skilled": 0.05588235294117647,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.10588235294117646,
+    "EER_random": 0.009313725490196061,
+    "AUC_skilled": 0.9612053056516724,
+    "AUC_random": 0.9995271049596309,
+    "EER_skilled_forgers_outside_train": 0.11980392156862746,
+    "fold": 1,
+    "normalization": "po_potpisu",
+    "band": 0.1,
+    "features": "sve",
+    "val_EER_skilled_best": 0.11583333333333334
+   },
+   {
+    "threshold": 1.3926187041207274,
+    "FRR": 0.1,
+    "FAR_skilled": 0.2911764705882353,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.1857843137254902,
+    "EER_random": 0.04460784313725488,
+    "AUC_skilled": 0.8940657439446368,
+    "AUC_random": 0.990715109573241,
+    "EER_skilled_forgers_outside_train": 0.2346441947565543,
+    "fold": 2,
+    "normalization": "po_potpisu",
+    "band": 0.1,
+    "features": "sve",
+    "val_EER_skilled_best": 0.07416666666666669
+   },
+   {
+    "threshold": 1.3509613614484,
+    "FRR": 0.18958333333333333,
+    "FAR_skilled": 0.065625,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.11875000000000001,
+    "EER_random": 0.003645833333333326,
+    "AUC_skilled": 0.94408203125,
+    "AUC_random": 0.9998372395833334,
+    "EER_skilled_forgers_outside_train": 0.1403985507246377,
+    "fold": 3,
+    "normalization": "po_potpisu",
+    "band": 0.1,
+    "features": "xy+v+p",
+    "val_EER_skilled_best": 0.11583333333333334
+   },
+   {
+    "threshold": 1.3582137004721135,
+    "FRR": 0.09583333333333334,
+    "FAR_skilled": 0.196875,
+    "FAR_random": 0.0,
+    "EER_skilled": 0.13749999999999998,
+    "EER_random": 0.027604166666666673,
+    "AUC_skilled": 0.9445963541666667,
+    "AUC_random": 0.9985026041666667,
+    "EER_skilled_forgers_outside_train": 0.15000000000000002,
+    "fold": 4,
+    "normalization": "po_potpisu",
+    "band": 0.1,
+    "features": "sve",
+    "val_EER_skilled_best": 0.11583333333333334
+   }
+  ],
+  "summary": {
+   "threshold": {
+    "mean": 1.3526289815127326,
+    "std": 0.02390122621445215
+   },
+   "FRR": {
+    "mean": 0.17198529411764704,
+    "std": 0.07507947858486473
+   },
+   "FAR_skilled": {
+    "mean": 0.13661764705882354,
+    "std": 0.09279832713953519
+   },
+   "FAR_random": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "EER_skilled": {
+    "mean": 0.14017156862745098,
+    "std": 0.027875998972656895
+   },
+   "EER_random": {
+    "mean": 0.01938725490196077,
+    "std": 0.014906155179995146
+   },
+   "AUC_skilled": {
+    "mean": 0.9334600138768743,
+    "std": 0.023068396568784316
+   },
+   "AUC_random": {
+    "mean": 0.9974476688653404,
+    "std": 0.0034039712478892603
+   },
+   "EER_skilled_forgers_outside_train": {
+    "mean": 0.1689693334099639,
+    "std": 0.04211757978971391
+   },
+   "val_EER_skilled_best": {
+    "mean": 0.10316666666666667,
+    "std": 0.01675310916417208
+   }
+  }
+ }
+}
