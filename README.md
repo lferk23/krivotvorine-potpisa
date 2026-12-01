@@ -90,7 +90,7 @@ Skripta redom napravi svih sedam koraka i za svaki ispiše koliko je trajao:
 | 4 | fuzija DTW-a i mreže | 1 min |
 | 5 | ablacija postavki DTW-a | 1 do 5 min |
 | 6 | tablice i DET krivulje | 1 min |
-| 7 | slike 2, 3 i 5 | 1 min |
+| 7 | slike 2, 3 i 6 | 1 min |
 
 Najduže traje korak 3, pa je najbolje pokrenuti ga preko noći. Računalo ne smije otići u stanje
 mirovanja (Postavke, Sustav, Napajanje).
