@@ -134,7 +134,7 @@ Rezultati opisani u radu nalaze se u mapi `results` ovog repozitorija, pa ih nak
 
 **Hoće li brojke biti iste kao u radu?** DTW daje potpuno iste brojke. Mreža daje iste brojke ako se
 uči s jednom procesorskom niti, što je zadano. Ako netko postavi više niti (varijabla `TORCH_THREADS`),
-rezultati mreže mogu se malo razlikovati. To je objašnjeno u odjeljku 8.6.
+rezultati mreže mogu se malo razlikovati.
 
 Rezultati mreže u radu dobiveni su na računalu ASUS Zenbook 14 (AMD Ryzen 5 7530U, Windows 11). Na drugom računalu ili
 operacijskom sustavu brojke mreže mogu se razlikovati za postotni bod ili dva, dok DTW svugdje daje iste brojke.
